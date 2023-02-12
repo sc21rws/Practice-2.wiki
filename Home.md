@@ -7,4 +7,5 @@ Welcome to the Practice-2 wiki!
 > Quote text
 
 - [x] Rob
-- [] Sophie
+- [ ] Sophie
+- [ ] Josh
